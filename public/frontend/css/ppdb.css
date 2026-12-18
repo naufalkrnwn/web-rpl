@@ -1,0 +1,366 @@
+.ppdb-page {
+    min-height: 65vh;
+    padding-bottom: 76px;
+    background: #f7f8fa;
+}
+
+.ppdb-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 66px 0 82px;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(255, 94, 20, .2), transparent 27%),
+        linear-gradient(120deg, #17243a, #263d61);
+    color: #fff;
+}
+
+.ppdb-hero::after {
+    position: absolute;
+    right: -70px;
+    bottom: -180px;
+    width: 420px;
+    height: 420px;
+    border: 1px solid rgba(255, 255, 255, .12);
+    border-radius: 50%;
+    content: "";
+}
+
+.ppdb-hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+.ppdb-eyebrow {
+    margin-bottom: 12px;
+    color: #ffb078;
+    font-size: .82rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.ppdb-hero h1 {
+    margin-bottom: 10px;
+    color: #fff;
+    font-size: clamp(2.15rem, 5vw, 3.4rem);
+    letter-spacing: -.04em;
+}
+
+.ppdb-hero p:last-child {
+    margin-bottom: 0;
+    color: rgba(255, 255, 255, .78);
+}
+
+.ppdb-content {
+    position: relative;
+    z-index: 2;
+    margin-top: -36px;
+}
+
+.ppdb-card,
+.ppdb-empty-card {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: clamp(22px, 4vw, 44px);
+    border: 1px solid rgba(23, 36, 58, .08);
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 18px 55px rgba(23, 36, 58, .09);
+}
+
+.ppdb-card-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.ppdb-status {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 12px;
+    padding: 7px 12px;
+    border-radius: 99px;
+    background: rgba(245, 124, 0, .1);
+    color: #c45d00;
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.ppdb-status-pending {
+    background: rgba(245, 124, 0, .1);
+    color: #c45d00;
+}
+
+.ppdb-card-heading h2,
+.ppdb-empty-card h2 {
+    margin: 0 0 8px;
+    color: #17243a;
+    font-size: clamp(1.55rem, 3vw, 2.2rem);
+    letter-spacing: -.025em;
+}
+
+.ppdb-year {
+    margin: 0;
+    color: #7a8492;
+}
+
+.ppdb-heading-icon,
+.ppdb-empty-icon {
+    display: grid;
+    width: 58px;
+    height: 58px;
+    flex: 0 0 58px;
+    place-items: center;
+    border-radius: 16px;
+    background: #fff2e8;
+    color: #f57c00;
+    font-size: 23px;
+}
+
+.ppdb-poster-wrap {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.ppdb-poster {
+    max-width: 100%;
+    max-height: 620px;
+    border-radius: 14px;
+    object-fit: contain;
+}
+
+.ppdb-description {
+    margin-bottom: 28px;
+    color: #5f6875;
+    font-size: 1.02rem;
+    line-height: 1.8;
+}
+
+.ppdb-section {
+    margin-top: 26px;
+    padding-top: 24px;
+    border-top: 1px solid #e9edf1;
+}
+
+.ppdb-section h3 {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 16px;
+    color: #17243a;
+    font-size: 1.1rem;
+}
+
+.ppdb-section h3 i {
+    color: #f57c00;
+}
+
+.ppdb-date-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px;
+}
+
+.ppdb-date-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 17px 18px;
+    border: 1px solid #edf0f3;
+    border-radius: 12px;
+    background: #fafbfc;
+}
+
+.ppdb-date-item small,
+.ppdb-contact small {
+    color: #7a8492;
+}
+
+.ppdb-date-item strong {
+    color: #263238;
+}
+
+.ppdb-list,
+.ppdb-steps {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ppdb-list li,
+.ppdb-steps li {
+    position: relative;
+    padding: 12px 15px 12px 42px;
+    border-radius: 10px;
+    background: #f8f9fb;
+    color: #4e5967;
+    line-height: 1.6;
+}
+
+.ppdb-list li::before {
+    position: absolute;
+    top: 13px;
+    left: 16px;
+    color: #f57c00;
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    content: "\f00c";
+}
+
+.ppdb-steps {
+    counter-reset: ppdb-step;
+}
+
+.ppdb-steps li {
+    counter-increment: ppdb-step;
+}
+
+.ppdb-steps li::before {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    display: grid;
+    width: 24px;
+    height: 24px;
+    place-items: center;
+    border-radius: 50%;
+    background: #f57c00;
+    color: #fff;
+    content: counter(ppdb-step);
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.ppdb-contact {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 26px;
+    padding: 17px;
+    border-radius: 12px;
+    background: #f5f7fa;
+    color: #f57c00;
+    font-size: 21px;
+}
+
+.ppdb-contact div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.ppdb-contact strong {
+    color: #263238;
+    font-size: .98rem;
+    overflow-wrap: anywhere;
+}
+
+.ppdb-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.ppdb-button {
+    display: inline-flex;
+    min-height: 46px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 18px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease;
+}
+
+.ppdb-button:hover {
+    transform: translateY(-2px);
+}
+
+.ppdb-button-primary {
+    background: #f57c00;
+    box-shadow: 0 8px 18px rgba(245, 124, 0, .18);
+    color: #fff;
+}
+
+.ppdb-button-primary:hover {
+    background: #e66a00;
+    color: #fff;
+}
+
+.ppdb-button-secondary {
+    border-color: #e1e6eb;
+    background: #fff;
+    color: #263238;
+}
+
+.ppdb-button-secondary:hover {
+    border-color: #f57c00;
+    color: #d76500;
+}
+
+.ppdb-empty-card {
+    padding-top: clamp(32px, 6vw, 60px);
+    padding-bottom: clamp(32px, 6vw, 60px);
+    text-align: center;
+}
+
+.ppdb-empty-icon {
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 18px;
+    border-radius: 22px;
+    font-size: 30px;
+}
+
+.ppdb-empty-card .ppdb-status {
+    display: table;
+    margin: 0 auto 14px;
+}
+
+.ppdb-empty-card h2 {
+    margin-bottom: 18px;
+}
+
+.ppdb-empty-card p {
+    max-width: 720px;
+    margin: 0 auto 12px;
+    color: #697586;
+    line-height: 1.75;
+}
+
+.ppdb-empty-card .ppdb-empty-note {
+    margin-top: 20px;
+    margin-bottom: 24px;
+    color: #263238;
+    font-weight: 600;
+}
+
+@media (max-width: 575.98px) {
+    .ppdb-hero {
+        padding: 48px 0 68px;
+    }
+
+    .ppdb-card-heading {
+        gap: 10px;
+    }
+
+    .ppdb-heading-icon {
+        width: 46px;
+        height: 46px;
+        flex-basis: 46px;
+        border-radius: 13px;
+        font-size: 19px;
+    }
+
+    .ppdb-actions,
+    .ppdb-actions .ppdb-button {
+        width: 100%;
+    }
+}
