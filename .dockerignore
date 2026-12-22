@@ -1,0 +1,16 @@
+.git
+.vercel
+.env
+.env.*
+!.env.example
+
+node_modules
+vendor
+tests
+
+database/database.sqlite
+*.sql
+*.sql.gz
+
+.DS_Store
+Thumbs.db
