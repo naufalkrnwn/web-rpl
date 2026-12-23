@@ -614,7 +614,7 @@
             </div>
             <div class="owl-carousel testimonial-carousel educator-carousel wow fadeInUp" data-wow-delay="0.1s">
                 <article class="educator-card">
-                    <img src="{{ asset('frontend/img/NAUFAL.jpeg') }}" alt="Hafiz Harafi">
+                    <img src="{{ asset('frontend/img/profil.jpg') }}" alt="Hafiz Harafi">
                     <div class="educator-card-caption">
                         <span class="educator-role">Ketua Kompetensi Keahlian</span>
                         <h3>Hafiz Harafi, S.Pd</h3>
@@ -622,7 +622,7 @@
                     </div>
                 </article>
                 <article class="educator-card">
-                    <img src="{{ asset('frontend/img/NAUFAL.jpeg') }}" alt="Eka Setiawati">
+                    <img src="{{ asset('frontend/img/profil.jpg') }}" alt="Eka Setiawati">
                     <div class="educator-card-caption">
                         <span class="educator-role">Konsentrasi RPL</span>
                         <h3>Eka Setiawati, S.Kom</h3>
@@ -630,7 +630,7 @@
                     </div>
                 </article>
                 <article class="educator-card">
-                    <img src="{{ asset('frontend/img/NAUFAL.jpeg') }}" alt="Nelvi Yanti">
+                    <img src="{{ asset('frontend/img/profil.jpg') }}" alt="Nelvi Yanti">
                     <div class="educator-card-caption">
                         <span class="educator-role">Konsentrasi RPL</span>
                         <h3>Nelvi Yanti, S.Kom</h3>
@@ -638,7 +638,7 @@
                     </div>
                 </article>
                 <article class="educator-card">
-                    <img src="{{ asset('frontend/img/NAUFAL.jpeg') }}" alt="Novi Mariani Dalimunte">
+                    <img src="{{ asset('frontend/img/profil.jpg') }}" alt="Novi Mariani Dalimunte">
                     <div class="educator-card-caption">
                         <span class="educator-role">Konsentrasi RPL</span>
                         <h3>Novi Mariani Dalimunte, S.Pd</h3>
@@ -646,7 +646,7 @@
                     </div>
                 </article>
                 <article class="educator-card">
-                    <img src="{{ asset('frontend/img/NAUFAL.jpeg') }}" alt="Rikha Afrianny">
+                    <img src="{{ asset('frontend/img/profil.jpg') }}" alt="Rikha Afrianny">
                     <div class="educator-card-caption">
                         <span class="educator-role">Pilihan Informatika</span>
                         <h3>Rikha Afrianny, S.Pd</h3>
@@ -654,7 +654,7 @@
                     </div>
                 </article>
                 <article class="educator-card">
-                    <img src="{{ asset('frontend/img/NAUFAL.jpeg') }}" alt="Rini Mulia Sari">
+                    <img src="{{ asset('frontend/img/profil.jpg') }}" alt="Rini Mulia Sari">
                     <div class="educator-card-caption">
                         <span class="educator-role">Dasar-dasar PPLG</span>
                         <h3>Rini Mulia Sari, S.Pd</h3>
