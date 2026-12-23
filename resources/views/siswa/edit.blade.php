@@ -46,7 +46,7 @@
 
             <div class="card-body">
                 <center>
-                    <h2>Input Data Siswa</h2>
+                    <h2>Edit Data Siswa</h2>
                 </center>
                 <a href="{{ route('siswa.index') }}" class="btn btn-primary mb-3 btn-sm"> Kembali</a>
 
