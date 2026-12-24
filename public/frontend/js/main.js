@@ -15,6 +15,24 @@
     // Initiate the wowjs
     new WOW().init();
 
+    // Reveal career prospects as the section enters the viewport.
+    var careerSection = document.querySelector('.career-section');
+    if (careerSection && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        careerSection.classList.add('career-section--ready');
+
+        if ('IntersectionObserver' in window) {
+            var careerObserver = new IntersectionObserver(function (entries) {
+                if (entries.some(function (entry) { return entry.isIntersecting; })) {
+                    careerSection.classList.add('is-visible');
+                    careerObserver.disconnect();
+                }
+            }, { threshold: 0.15 });
+
+            careerObserver.observe(careerSection);
+        } else {
+            careerSection.classList.add('is-visible');
+        }
+    }
 
     // Sticky Navbar
     $(window).scroll(function () {
@@ -38,20 +56,6 @@
         $('html, body').animate({scrollTop: 0}, 1500, 'easeInOutExpo');
         return false;
     });
-
-
-    // Modal Video
-    var $videoSrc;
-    $('.btn-play').click(function () {
-        $videoSrc = $(this).data("src");
-    });
-    console.log($videoSrc);
-    $('#videoModal').on('shown.bs.modal', function (e) {
-        $("#video").attr('src', $videoSrc + "?autoplay=1&amp;modestbranding=1&amp;showinfo=0");
-    })
-    $('#videoModal').on('hide.bs.modal', function (e) {
-        $("#video").attr('src', $videoSrc);
-    })
 
 
     // Facts counter
